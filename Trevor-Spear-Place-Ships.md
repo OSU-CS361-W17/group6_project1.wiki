@@ -5,9 +5,3 @@ I want to be able to place my ships in any direction I want (North, South, East,
 
 I don't want to be able to place a ship on another ship.
 I don't want to go on to the next stage of the game if all my ships haven't been placed down.
-
-
-
-Card: (“As a [user], I want [function], so that [value]”)
-Conversation: (Details that clarify the user story) 
-Confirmation: (Tests to know when the User Story is completed)
