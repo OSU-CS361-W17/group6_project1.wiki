@@ -5,3 +5,5 @@ I want to be able to place my ships in any direction I want (North, South, East,
 
 I don't want to be able to place a ship on another ship.
 I don't want to go on to the next stage of the game if all my ships haven't been placed down.
+
+INVEST- Make sure I can fill out each letter
