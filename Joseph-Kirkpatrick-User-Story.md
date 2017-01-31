@@ -1,6 +1,5 @@
-As a user I would like to know where I have shot, so I don't shoot the same square twice
+Card: As a user I would like to know where I have shot, so I don't shoot the same square twice
 
-I want to know on my opponents game board where I have hit, missed or have not shot.
+Conversation: I want the squares to be red if a ship has been hit, green if missed and blue if no shot has been fired at it.
 
-I don't want to hit the same square twice. I don't want to progress until the most recent shot is registered on the board
-
+Confirmation: I can give coordinates and read if they have been passed to the front end to be displayed. I can visually confirm if the squares change color.
