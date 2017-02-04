@@ -8,5 +8,5 @@ On the main screen, I want to select what ship I want to place down and which co
 
 **Confirmation:**
 
-The screen will give all necessary options to place the ship on the rows and column of the board and if vertical or horizontal. After placing the ship the tiles on the board that have the ship will turn from blue to yellow. We can test to make sure no other ship is on another by testing the coordinates from the start to the end of the ship to make sure they don't overlap someone else and then if it is then back the overlapping ship out and don't place it on the board. 
+The screen will give all necessary options to place the ship on the rows and column of the board as well as vertical or horizontal orientation of the ship. After placing the ship, the tiles on the board that have the ship will turn from blue to yellow. We can test to make sure no other ship is on another by testing the coordinates from the start to the end of the ship to make sure that they don't overlap; if they are overlapping, the ship to be placed will not be set to the board until the user has moved the ship to an appropriate set of tiles. We will also test to make sure that the length of each ship is within the perimeter of the 10x10 board before placing the ship. 
 
