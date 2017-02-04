@@ -1,10 +1,10 @@
 **Card:**
 
-As a user, I want to be able to place ships on the board, so that I can start playing the game.I want to be able to place ships only on the titles of the board. I want to be able to place my ships anywhere on the board. I want to be able to place the ship vertically or horizontally.
+As a user, I want to be able to place ships on the board so that I can start playing the game. I want to be able to place ships only on the tiles of the board. I want to be able to place my ships anywhere on the 10x10 board. I want to be able to place the ship vertically or horizontally.
 
 **Conversation:**
 
-On the main screen I want to select what ship I want to place down and which coordinates for the start of the ship by using rows and columns of the board. Then before I place I want the option vertically or horizontally from the point I gave and if the ship is vertical then straight down from that point I gave or right if horizontal. And I don't want to be able to place a ship on another ship because some people will cheat by doing that. Another thing I want is to be able to move a ship that I placed down in case i accidentally place it in the wrong spot.
+On the main screen, I want to select what ship I want to place down and which coordinates for the start of the ship by using rows and columns of the board. Then before I place the ship, I want the option to specify whether the ship will have a horizontal or vertical orientation from the point that I specified. If I specify the ship to have a horizontal orientation, I want the ship to go to the right from the point that I put in; if I specify the ship to have a vertical orientation, I want the ship to go down from the point that I put in. And I don't want to be able to place a ship on another ship because some people will cheat by doing that. Another thing I want to do is to be able to move a ship that I placed down in case I accidentally place it in the wrong spot.
 
 **Confirmation:**
 
